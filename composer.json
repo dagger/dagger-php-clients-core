@@ -6,7 +6,7 @@
     "license": "Apache-2.0",
     "require": {
         "php": ">=8.2",
-        "dagger/dagger": "dev-main"
+        "dagger/dagger": "1.0.0-beta.32"
     },
     "autoload": {
         "psr-4": {
